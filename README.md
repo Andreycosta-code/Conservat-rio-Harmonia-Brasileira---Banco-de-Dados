@@ -213,4 +213,4 @@ O modelo de dados está normalizado até a **Terceira Forma Normal (3FN)**:
 
 ## Licença
 
-Este projeto foi desenvolvido para fins educacionais como parte do curso de Modelagem de Banco de Dados e s dados nela colocados são totalmente ficticios.
+Este projeto foi desenvolvido para fins educacionais como parte do curso de Modelagem de Banco de Dados e os dados nela colocados são totalmente ficticios.
